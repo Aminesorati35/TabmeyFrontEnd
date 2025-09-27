@@ -2,10 +2,10 @@ import Image from 'next/image'
 import Link from 'next/link'
 import React from 'react'
 
-const SingleRestaurant = ({restaurant,isMiddle,key}) => {
+const SingleRestaurant = ({restaurant,isMiddle}) => {
   return (
     <Link
-      href={`restaurant/${key}`}
+      href={`restaurant/${restaurant.id}`}
       className={`flex flex-col  rounded  shadow-md p-5 pb-10 gap-2 hover:scale-105 transition duration-300 cursor-pointer  ${
         isMiddle ? "md:shadow-xl md:shadow-orange-300 shadow-orange-200 md:translate-y-3" : "shadow-md shadow-orange-200"
       }`}
